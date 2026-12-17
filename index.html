@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adem — Robotics, Informatics & AI</title>
+<meta name="description" content="Adem, Tunisian student and ATAST robotics club member, aiming for the International Olympiad in AI (IOAI).">
+<style>
+:root{--bg:#f6f1e9;--surface:#efe8dc;--ink:#1f1f1f;--muted:#4a4a4a;--accent:#7a3e2e;--line:#d6cdbd;--max:1080px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.125rem/1.7 Georgia,"Times New Roman",serif}
+h1,h2,h3,.nav,button,input,textarea,.chip,.tag{font-family:"Helvetica Neue",Arial,sans-serif}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 1.5rem}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:#fff;padding:.75rem 1rem;z-index:20}
+.skip:focus{left:0}
+header.site{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:4rem;flex-wrap:wrap}
+.logo{font:700 1.25rem "Helvetica Neue",Arial,sans-serif;text-decoration:none;color:var(--ink)}
+.nav{display:flex;gap:1.25rem;flex-wrap:wrap;font-size:.95rem}
+.nav a{color:var(--ink);text-decoration:none;padding:.25rem 0;border-bottom:2px solid transparent}
+.nav a:hover{border-color:var(--accent)}
+section{padding:6rem 0;border-bottom:1px solid var(--line)}
+h2{font-size:clamp(1.75rem,4vw,2.5rem);line-height:1.15;margin:0 0 2.5rem;letter-spacing:-.01em}
+h2::before{content:attr(data-n);display:block;color:var(--accent);font-size:.9rem;letter-spacing:.12em;margin-bottom:.5rem}
+.hero{padding:8rem 0 6rem}
+.eyebrow{color:var(--accent);font:600 .9rem "Helvetica Neue",Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;margin:0 0 1.5rem}
+h1{font-size:clamp(2.75rem,9vw,6rem);line-height:1;margin:0 0 2rem;letter-spacing:-.03em}
+.lead{font-size:clamp(1.25rem,2.5vw,1.6rem);line-height:1.5;max-width:42ch;margin:0 0 2.5rem}
+.btn{display:inline-block;font:600 1rem "Helvetica Neue",Arial,sans-serif;padding:.9rem 1.5rem;border:2px solid var(--ink);background:var(--ink);color:var(--bg);text-decoration:none;cursor:pointer;margin:0 .75rem .75rem 0}
+.btn.alt{background:transparent;color:var(--ink)}
+.btn:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:2rem}
+.chip{font-size:.95rem;padding:.5rem 1rem;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.5rem;list-style:none;margin:0;padding:0}
+.card{background:var(--surface);padding:1.75rem;border-top:4px solid var(--accent)}
+.card[hidden]{display:none}
+.card h3{margin:.5rem 0;font-size:1.2rem}
+.card p{margin:0;color:var(--muted);font-size:1rem}
+.tag{font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:700}
+.note{color:var(--muted);font-size:.95rem;margin-top:1.5rem}
+table{width:100%;border-collapse:collapse;font-family:"Helvetica Neue",Arial,sans-serif}
+th,td{text-align:left;padding:1rem .75rem;border-bottom:1px solid var(--line)}
+thead th{font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.dots{letter-spacing:.2em;color:var(--accent);font-size:1.1rem;white-space:nowrap}
+.tbl{overflow-x:auto}
+.edu{border-left:4px solid var(--accent);padding-left:1.5rem;max-width:60ch}
+.edu h3{margin:0 0 .25rem;font-family:"Helvetica Neue",Arial,sans-serif}
+form{display:grid;gap:1.25rem;max-width:600px}
+label{font:600 .95rem "Helvetica Neue",Arial,sans-serif;display:block;margin-bottom:.4rem}
+input,textarea{width:100%;font-size:1.05rem;padding:.8rem;border:2px solid var(--ink);background:#fff;color:var(--ink)}
+.status{min-height:1.5rem;color:var(--accent);font-family:"Helvetica Neue",Arial,sans-serif}
+footer{padding:3rem 0;color:var(--muted);font:.95rem "Helvetica Neue",Arial,sans-serif}
+@media (max-width:600px){section{padding:4rem 0}.hero{padding:5rem 0 4rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{header.site,.filters,#contact,.btn,.skip{display:none}section{padding:1.5rem 0;border:0}.card[hidden]{display:block}body{background:#fff;font-size:11pt}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="#top">Adem</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#work">Work</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <p class="eyebrow">Tunisia · Teboulba · ATAST member</p>
+      <h1>Adem</h1>
+      <p class="lead">I am a Tunisian student who builds with robotics, code and AI to turn curiosity into working ideas. I am training to represent Tunisia at the International Olympiad in AI (IOAI).</p>
+      <a class="btn" href="#work">See my work</a>
+      <button class="btn alt" type="button" id="pdf">Download CV (PDF)</button>
+      <a class="btn alt" href="#contact">Get in touch</a>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <h2 data-n="01">Projects &amp; experience</h2>
+      <div class="filters" role="group" aria-label="Filter cards">
+        <button class="chip" type="button" data-f="all" aria-pressed="true">All</button>
+        <button class="chip" type="button" data-f="club" aria-pressed="false">Club</button>
+        <button class="chip" type="button" data-f="project" aria-pressed="false">Projects</button>
+        <button class="chip" type="button" data-f="goal" aria-pressed="false">Goals</button>
+      </div>
+      <ul class="grid" id="cards">
+        <li class="card" data-c="club"><span class="tag">Club · Ongoing</span><h3>Member, ATAST</h3><p>Part of the Tunisian Association for the Future of Science and Technology, a youth association known for training students in robotics and programming and for its international medals.</p></li>
+        <li class="card" data-c="club"><span class="tag">Club · Ongoing</span><h3>Robotics competitions</h3><p>Learning the build, code and teamwork needed for national and international robotics challenges, the path ATAST teams follow.</p></li>
+        <li class="card" data-c="project"><span class="tag">Project · Add yours</span><h3>Robot project title</h3><p>Describe a robot you built: the problem, your role, the tools (Arduino, Python…) and the result.</p></li>
+        <li class="card" data-c="project"><span class="tag">Project · Add yours</span><h3>Informatics / AI project</h3><p>Describe a program or small model you made, what it does and what you learned.</p></li>
+        <li class="card" data-c="goal"><span class="tag">Goal · In preparation</span><h3>International Olympiad in AI (IOAI)</h3><p>Studying machine learning, Python and problem solving to qualify and represent Tunisia.</p></li>
+      </ul>
+      <p class="note">Cards marked “Add yours” are placeholders. Replace them with your real projects.</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <h2 data-n="02">Skills matrix</h2>
+      <div class="tbl">
+        <table>
+          <caption class="note" style="text-align:left;caption-side:bottom">● = level out of 5. Adjust to your real level.</caption>
+          <thead><tr><th scope="col">Skill</th><th scope="col">Area</th><th scope="col">Level</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Python</th><td>Informatics / AI</td><td><span class="dots" aria-label="3 out of 5">●●●○○</span></td></tr>
+            <tr><th scope="row">Machine learning basics</th><td>AI</td><td><span class="dots" aria-label="2 out of 5">●●○○○</span></td></tr>
+            <tr><th scope="row">Robot building &amp; electronics</th><td>Robotics</td><td><span class="dots" aria-label="3 out of 5">●●●○○</span></td></tr>
+            <tr><th scope="row">Mathematics</th><td>Foundations</td><td><span class="dots" aria-label="4 out of 5">●●●●○</span></td></tr>
+            <tr><th scope="row">Teamwork &amp; problem solving</th><td>Soft skills</td><td><span class="dots" aria-label="4 out of 5">●●●●○</span></td></tr>
+            <tr><th scope="row">Arabic · French · English</th><td>Languages</td><td><span class="dots" aria-label="3 out of 5">●●●○○</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="wrap">
+      <h2 data-n="03">Education</h2>
+      <div class="edu">
+        <h3>3ème année Mathématiques</h3>
+        <p>Lycée de Teboulba, Tunisia<br>Focus: mathematics, informatics, and self-study in AI for IOAI preparation.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2 data-n="04">Contact</h2>
+      <form id="form" novalidate>
+        <div><label for="n">Name</label><input id="n" name="name" autocomplete="name" required></div>
+        <div><label for="e">Email</label><input id="e" name="email" type="email" autocomplete="email" required></div>
+        <div><label for="m">Message</label><textarea id="m" name="message" rows="5" required></textarea></div>
+        <div><button class="btn" type="submit">Send message</button></div>
+        <p class="status" id="status" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">© <span id="y"></span> Adem · Teboulba, Tunisia</div></footer>
+
+<script>
+(function(){
+  var chips=document.querySelectorAll('.chip'),cards=document.querySelectorAll('#cards .card');
+  chips.forEach(function(c){c.addEventListener('click',function(){
+    chips.forEach(function(x){x.setAttribute('aria-pressed',x===c)});
+    cards.forEach(function(k){k.hidden=c.dataset.f!=='all'&&k.dataset.c!==c.dataset.f});
+  })});
+  document.getElementById('pdf').addEventListener('click',function(){window.print()});
+  document.getElementById('y').textContent=new Date().getFullYear();
+  var CONTACT_EMAIL='your-email@example.com'; // replace with your address
+  document.getElementById('form').addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var f=ev.target,s=document.getElementById('status');
+    if(!f.name.value.trim()||!f.email.validity.valid||!f.message.value.trim()){s.textContent='Please fill in all fields with a valid email.';return}
+    location.href='mailto:'+CONTACT_EMAIL+'?subject='+encodeURIComponent('CV site message from '+f.name.value)+'&body='+encodeURIComponent(f.message.value+'\n\n'+f.name.value+' ('+f.email.value+')');
+    s.textContent='Opening your email app…';
+  });
+})();
+</script>
+</body>
+</html>
